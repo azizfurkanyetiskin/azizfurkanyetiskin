@@ -17,4 +17,5 @@ I build modern web applications and continuously improve my skills.
 - Form Project
 
 ## 📫 Contact
-- LinkedIn: https://linkedin.com/in/AzizFurkanYetişkin
+- LinkedIn: [https://linkedin.com/in/AzizFurkanYetişkin
+](https://www.linkedin.com/in/aziz-furkan-yeti%C5%9Fkin-487058405/)
