@@ -1,0 +1,16 @@
+{
+  "name": "frkn-ai-studio",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Premium bilingual AI SaaS site with OpenRouter free-model support and optional OpenAI",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check server.mjs && node --check app.js && node --check lib/ai.mjs && node --check api/ai.js && node --check api/status.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

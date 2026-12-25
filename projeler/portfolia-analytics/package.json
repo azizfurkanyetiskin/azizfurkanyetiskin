@@ -1,0 +1,25 @@
+{
+  "name": "portfolia-analytics",
+  "version": "5.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/core-check.cjs",
+    "test:extended": "node tests/extended-check.cjs",
+    "check": "npm run typecheck && npm run test && npm run test:extended && npm run build"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

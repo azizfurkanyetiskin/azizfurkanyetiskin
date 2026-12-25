@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f9fc" />
+  <meta name="description" content="FRKN AI Studio: düşün, üret, özetle, çevir ve stratejini oluştur. Gerçek yapay zekâ destekli premium çalışma alanı." />
+  <meta property="og:title" content="FRKN — Yapay zekâyla düşün, üret, geliştir." />
+  <meta property="og:description" content="Yazma, düşünme ve üretme sürecinin yeni çalışma alanı." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <title>FRKN — Yapay Zekâ Stüdyosu</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Ana içeriğe geç</a>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div class="site-shell">
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#/" aria-label="FRKN ana sayfa">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M23 9c-3-2-6-3-9-3-4 0-7 2-7 6s3 5 8 6l2 1c4 1 6 3 6 6s-4 5-9 5c-4 0-7-1-10-4" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round"/></svg></span>
+        <span>FRKN</span><span class="brand-ai">AI</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#features" data-t="nav.features">Özellikler</a>
+        <a href="#how" data-t="nav.how">Nasıl çalışır?</a>
+        <a href="#usecases" data-t="nav.usecases">Kullanım alanları</a>
+        <a href="#faq" data-t="nav.faq">SSS</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="lang-switch" id="langBtn" aria-label="Change language"><span id="langLabel">EN</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        <button type="button" class="icon-button theme-switch" id="themeBtn" aria-label="Change theme"><span id="themeIcon">☾</span></button>
+        <a class="btn btn-dark header-cta" href="#/studio"><span data-t="nav.open">Stüdyoyu aç</span><span aria-hidden="true">↗</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#features" data-t="nav.features">Özellikler</a>
+      <a href="#how" data-t="nav.how">Nasıl çalışır?</a>
+      <a href="#usecases" data-t="nav.usecases">Kullanım alanları</a>
+      <a href="#faq" data-t="nav.faq">SSS</a>
+      <a href="#/studio" data-t="nav.open">Stüdyoyu aç</a>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <div id="homeView">
+      <section class="hero">
+        <div class="hero-ambient ambient-a"></div><div class="hero-ambient ambient-b"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-pulse"></span><span data-t="hero.eyebrow">YENİ NESİL YAPAY ZEKÂ ÇALIŞMA ALANI</span><span class="eyebrow-icon">✦</span></div>
+            <h1 data-t-html="hero.headline">Harika fikirler.<br/><em>Sınırsız olasılıklar.</em></h1>
+            <p class="hero-subtitle" data-t="hero.subtitle">Fikirlerinizi sözcüklere, sözcüklerinizi sonuçlara dönüştürün. Yazın, özetleyin, çevirin, planlayın — tek bir akıllı çalışma alanında.</p>
+            <div class="hero-buttons">
+              <a class="btn btn-primary btn-large" href="#/studio"><span data-t="hero.primary">Yapay zekâyı deneyin</span><span class="btn-arrow">↗</span></a>
+              <a class="btn btn-outline btn-large" href="#features"><span data-t="hero.secondary">Özellikleri keşfet</span><span>↓</span></a>
+            </div>
+            <div class="hero-proof"><span class="proof-icon">✳</span><span data-t="hero.proof">Gerçek yapay zekâ. Gerçek üretkenlik. Sahte demo yok.</span></div>
+          </div>
+          <div class="hero-art" aria-label="AI platform visual preview">
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+            <div class="preview-window">
+              <div class="preview-top"><div class="mini-dots"><i></i><i></i><i></i></div><span class="preview-url">frkn / studio</span><span class="preview-top-icon">↗</span></div>
+              <div class="preview-content">
+                <div class="preview-side"><div class="preview-logo">✦</div><span class="preview-side-icon selected">▦</span><span class="preview-side-icon">✧</span><span class="preview-side-icon">≡</span><span class="preview-side-icon">◷</span><span class="preview-side-bottom">◉</span></div>
+                <div class="preview-main">
+                  <div class="preview-main-heading"><span class="tiny-overline">AI STUDIO / CREATE</span><span class="preview-avatar">S</span></div>
+                  <h3 data-t="preview.title">Bugün ne oluşturalım?</h3>
+                  <p data-t="preview.sub">Bir fikir yazın, gerisini birlikte halledelim.</p>
+                  <div class="preview-prompt"><span>✦</span><span data-t="preview.prompt">Yeni markam için yaratıcı bir lansman metni yaz...</span><b>↗</b></div>
+                  <div class="preview-result"><div class="result-head"><span class="result-star">✳</span><b>FRKN AI</b><span class="preview-faux-live" data-t="preview.tag">ÖN İZLEME</span></div><div class="fake-line long"></div><div class="fake-line medium"></div><div class="fake-line full"></div><div class="fake-line short"></div><div class="preview-result-bottom"><span class="check-dot">✓</span><span data-t="preview.status">İçerik taslağı hazır</span><span class="arrow-soft">↗</span></div></div>
+                  <div class="preview-tools"><span>✎ <span data-t="tools.write">İçerik üret</span></span><span>▤ <span data-t="tools.summarize">Özetle</span></span><span>◎ <span data-t="tools.translate">Çevir</span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-card float-idea"><div class="floating-icon">✳</div><div><strong data-t="floating.idea">Fikirden üretime</strong><small data-t="floating.ideaSub">Tek bir çalışma alanında</small></div></div>
+            <div class="floating-card float-magic"><div class="spark-orb">✦</div><span data-t="floating.creative">Yaratıcılık, güçlendirildi.</span></div>
+            <span class="hero-deco deco-star-one">✳</span><span class="hero-deco deco-star-two">✧</span>
+          </div>
+        </div>
+        <div class="container metric-row"><span data-t="metrics.intro">İHTİYACINIZ OLAN HER ŞEY, TEK YERDE</span><div><span>01 / <b data-t="metrics.create">Üret</b></span><span>02 / <b data-t="metrics.think">Düşün</b></span><span>03 / <b data-t="metrics.grow">Geliş</b></span></div></div>
+      </section>
+
+      <section id="features" class="section features-section">
+        <div class="container">
+          <div class="section-heading center"><div class="section-kicker"><span>✦</span> <span data-t="feature.kicker">KABİLİYETLER</span></div><h2 data-t-html="feature.headline">Daha az uğraş.<br/><em>Daha büyük fikirler.</em></h2><p data-t="feature.description">Beş güçlü araç, tek ve frknsel bir deneyim. Rutini hafifletin; yaratıcılığa daha fazla yer açın.</p></div>
+          <div class="feature-grid">
+            <article class="feature-card feature-main"><div class="feature-card-head"><span class="f-icon purple">✳</span><span class="feature-nr">01 — 05</span></div><div class="feature-main-image"><div class="bubble bubble-user" data-t="feature.chatExample">Markam için nasıl bir konumlandırma yapmalıyım?</div><div class="bubble bubble-ai"><span>✦</span><div><div class="skeleton-line w90"></div><div class="skeleton-line w70"></div><div class="skeleton-line w80"></div></div></div><div class="feature-spark">✧</div></div><div class="feature-card-foot"><div><h3 data-t="feature.chatTitle">Düşünce ortağınız</h3><p data-t="feature.chatDesc">Bağlamı koruyan, sorularınızı anlayan gerçek AI sohbeti.</p></div><a href="#/studio" data-mode="chat" class="circle-link" aria-label="Try AI chat">↗</a></div></article>
+            <article class="feature-card feature-card-soft"><div class="feature-card-head"><span class="f-icon peach">✎</span><span class="feature-nr">02 — 05</span></div><div class="write-visual"><div class="write-file"><span class="write-file-icon">✦</span><div class="write-file-title"></div><div class="write-file-line"></div><div class="write-file-line sm"></div><div class="write-file-line"></div><div class="write-cursor"></div></div><span class="small-floating-chip">✦ CREATIVE</span></div><div class="feature-card-foot"><div><h3 data-t="feature.writeTitle">İçerik stüdyosu</h3><p data-t="feature.writeDesc">Markanıza uygun e-posta, reklam ve sosyal medya metinleri.</p></div><a href="#/studio" data-mode="write" class="circle-link" aria-label="Try writing tool">↗</a></div></article>
+            <article class="feature-card"><div class="feature-card-head"><span class="f-icon mint">▤</span><span class="feature-nr">03 — 05</span></div><div class="summary-visual"><div class="summary-before"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div><div class="summary-arrow">→</div><div class="summary-after"><span>✦</span><div class="line"></div><div class="line"></div><div class="line short"></div></div></div><div class="feature-card-foot"><div><h3 data-t="feature.summaryTitle">Akıllı özetler</h3><p data-t="feature.summaryDesc">Uzun metinlerin içinden önemli noktaları saniyeler içinde ayıklayın.</p></div><a href="#/studio" data-mode="summarize" class="circle-link" aria-label="Try summarizer">↗</a></div></article>
+            <article class="feature-card feature-linguist"><div class="feature-card-head"><span class="f-icon pink">◎</span><span class="feature-nr">04 — 05</span></div><div class="translate-visual"><div><small>TR</small><b>Merhaba!</b></div><span>⇄</span><div><small>EN</small><b>Hello!</b></div></div><div class="feature-card-foot"><div><h3 data-t="feature.translateTitle">Bağlamı anlayan çeviri</h3><p data-t="feature.translateDesc">Kelime kelime değil; anlamı ve tonu koruyan çeviriler.</p></div><a href="#/studio" data-mode="translate" class="circle-link" aria-label="Try translator">↗</a></div></article>
+            <article class="feature-card feature-wide"><div class="feature-wide-left"><div class="feature-card-head"><span class="f-icon blue">⌁</span><span class="feature-nr">05 — 05</span></div><div class="feature-card-foot"><div><h3 data-t="feature.strategyTitle">Bir sonraki hamleniz, daha net.</h3><p data-t="feature.strategyDesc">Hedef kitlenizi, mesajınızı ve büyüme adımlarınızı tek bir stratejide toplayın.</p></div><a href="#/studio" data-mode="strategy" class="circle-link" aria-label="Try strategist">↗</a></div></div><div class="strategy-visual"><div class="strategy-pill">✳ <span data-t="strategy.idea">Fikir</span></div><span>→</span><div class="strategy-pill">▤ <span data-t="strategy.plan">Plan</span></div><span>→</span><div class="strategy-pill good">↗ <span data-t="strategy.action">Aksiyon</span></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section how-section"><div class="container how-grid"><div class="how-text"><div class="section-kicker"><span>✦</span> <span data-t="how.kicker">NASIL ÇALIŞIR?</span></div><h2 data-t-html="how.headline">İyi işler,<br/><em>küçük bir fikirle başlar.</em></h2><p data-t="how.sub">Karmaşık paneller yok. Öğrenmesi zor araçlar yok. Sadece siz, fikriniz ve onu ileri taşıyan bir yapay zekâ.</p><a class="btn btn-dark" href="#/studio"><span data-t="how.button">Hemen başla</span> ↗</a></div><div class="steps"><div class="step"><span class="step-index">01</span><div><h3 data-t="how.step1Title">Aracını seç</h3><p data-t="how.step1Desc">Sohbet, içerik, özet, çeviri ya da strateji.</p></div><span class="step-symbol">◈</span></div><div class="step"><span class="step-index">02</span><div><h3 data-t="how.step2Title">Fikrini anlat</h3><p data-t="how.step2Desc">Bir cümle de yeter, detaylı bir brief de.</p></div><span class="step-symbol">✎</span></div><div class="step"><span class="step-index">03</span><div><h3 data-t="how.step3Title">Birlikte geliştir</h3><p data-t="how.step3Desc">Gerçek AI yanıtını gör, düzenle, kopyala ve kullan.</p></div><span class="step-symbol">✳</span></div></div></div></section>
+
+      <section id="usecases" class="section cases-section"><div class="container"><div class="section-heading cases-heading"><div><div class="section-kicker"><span>✦</span> <span data-t="case.kicker">HER FİKRE YER VAR</span></div><h2 data-t-html="case.headline">Yaptığınız işe<br/><em>güç katmak için.</em></h2></div><p data-t="case.sub">İlk mesajınızdan son düzenlemeye kadar, FRKN işlerinizi daha kolay ve keyifli hale getirir.</p></div><div class="case-grid"><button type="button" class="case-tile" data-prompt="Bir kahve markası için 3 yaratıcı Instagram paylaşımı ve her biri için kısa bir CTA yaz."><div class="case-top"><span>↗</span><span class="case-type">CONTENT</span></div><div class="case-icon color-1">▧</div><h3 data-t="case.social">Sosyal medya</h3><p data-t="case.socialDesc">Paylaşılmaya değer fikirler</p></button><button type="button" class="case-tile" data-prompt="Yeni bir dijital ürünün lansmanı için hedef kitle, mesajlaşma ve ilk 30 günlük pazarlama planı oluştur."><div class="case-top"><span>↗</span><span class="case-type">GROWTH</span></div><div class="case-icon color-2">⌁</div><h3 data-t="case.launch">Ürün lansmanı</h3><p data-t="case.launchDesc">Düşünülmüş büyüme planları</p></button><button type="button" class="case-tile" data-prompt="Ekibimize yeni katılan çalışanlar için sıcak ve profesyonel bir hoş geldin e-postası yaz."><div class="case-top"><span>↗</span><span class="case-type">WORKFLOW</span></div><div class="case-icon color-3">✉</div><h3 data-t="case.email">İş iletişimi</h3><p data-t="case.emailDesc">Daha iyi mesajlar, daha az uğraş</p></button></div></div></section>
+
+      <section class="section big-cta-section"><div class="container"><div class="big-cta"><div class="cta-dots"></div><div class="cta-arc"></div><span class="cta-small" data-t="cta.kicker">HAZIR MISIN?</span><h2 data-t-html="cta.headline">Bir fikrin var.<br/><em>Gerisini birlikte yapalım.</em></h2><p data-t="cta.sub">Boş sayfaya bakmak yerine ilk fikrini yaz. FRKN oradan devam etsin.</p><a href="#/studio" class="btn btn-white btn-large"><span data-t="cta.button">AI Studio'yu aç</span> ↗</a><span class="cta-star">✳</span></div></div></section>
+
+      <section id="faq" class="section faq-section"><div class="container faq-grid"><div><div class="section-kicker"><span>✦</span> <span data-t="faq.kicker">SIKÇA SORULAN SORULAR</span></div><h2 data-t-html="faq.headline">Merak ettiğin<br/><em>her şey burada.</em></h2><p data-t="faq.sub">Deneme projesinin sınırlarını da açıkça anlatıyoruz.</p></div><div class="faq-list"><details><summary data-t="faq.q1">Bu gerçekten çalışan bir yapay zekâ mı?</summary><p data-t="faq.a1">Evet. API bağlantısı yapılandırıldığında sorular yapay zekâ modeline güvenli sunucu üzerinden gönderilir. Yanıtlar canlı üretilir; hazır metin veya simülasyon değildir.</p></details><details><summary data-t="faq.q2">API bağlantısı yoksa ne olur?</summary><p data-t="faq.a2">Arayüz, bağlantının kurulmadığını açıkça belirtir. Yapay zekâ çalışıyormuş gibi sahte yanıt gösterilmez.</p></details><details><summary data-t="faq.q3">Yazdıklarım kaydediliyor mu?</summary><p data-t="faq.a3">Bu demo sohbet geçmişini yalnızca kendi tarayıcınızda tutar. Mesajlar yanıt üretmek üzere yapay zekâ sağlayıcısına gönderilir. Sunucu uygulama veritabanına sohbet kaydetmez.</p></details><details><summary data-t="faq.q4">Bu platformda üyelik ve ödeme var mı?</summary><p data-t="faq.a4">Hayır. Bu sürüm bir referans ve ürün demosudur; gerçek abonelik, hesap veya ödeme altyapısı sunmaz.</p></details></div></div></section>
+    </div>
+
+    <section id="studioView" class="studio-view" hidden aria-label="FRKN AI Studio">
+      <div class="studio-shell">
+        <aside class="studio-sidebar" id="studioSidebar">
+          <div class="studio-side-head"><span class="studio-side-caption" data-t="studio.workspace">ÇALIŞMA ALANI</span><span class="studio-side-mark">✦</span></div>
+          <p class="sidebar-label" data-t="studio.tools">ARAÇLAR</p>
+          <nav class="tool-nav" id="toolNav" aria-label="AI tools">
+            <button class="tool-btn active" type="button" data-tool="chat"><span class="tool-icon">✳</span><span data-t="tools.chat">AI Sohbet</span><span class="nav-chevron">↗</span></button>
+            <button class="tool-btn" type="button" data-tool="write"><span class="tool-icon">✎</span><span data-t="tools.write">İçerik üret</span><span class="nav-chevron">↗</span></button>
+            <button class="tool-btn" type="button" data-tool="summarize"><span class="tool-icon">▤</span><span data-t="tools.summarize">Özetle</span><span class="nav-chevron">↗</span></button>
+            <button class="tool-btn" type="button" data-tool="translate"><span class="tool-icon">◎</span><span data-t="tools.translate">Çevir</span><span class="nav-chevron">↗</span></button>
+            <button class="tool-btn" type="button" data-tool="strategy"><span class="tool-icon">⌁</span><span data-t="tools.strategy">Strateji oluştur</span><span class="nav-chevron">↗</span></button>
+          </nav>
+          <div class="side-spacer"></div>
+          <div class="side-info"><span>✦</span><b data-t="studio.tipTitle">Daha iyi sonuçlar</b><p data-t="studio.tipDesc">Ne kadar detay verirseniz, yanıt o kadar size özel olur.</p></div>
+          <a href="#/" class="back-home"><span>←</span> <span data-t="studio.back">Ana sayfaya dön</span></a>
+        </aside>
+        <div class="studio-main">
+          <div class="studio-toolbar"><div class="studio-breadcrumb"><span>FRKN</span><span>/</span><strong id="activeBreadcrumb">AI Sohbet</strong></div><div class="studio-toolbar-right"><span id="apiStatusDot" class="status-indicator"></span><span id="apiStatusText" class="api-status-text">Bağlantı kontrol ediliyor</span><button class="studio-small-btn" type="button" id="newSessionBtn" title="New conversation">＋ <span data-t="studio.new">Yeni</span></button></div></div>
+          <div id="studioAlert" class="studio-alert" hidden><span class="alert-icon">!</span><span id="studioAlertText"></span><button type="button" id="studioAlertClose" aria-label="Dismiss">×</button></div>
+          <div id="studioContent" class="studio-content">
+            <div class="studio-welcome" id="studioWelcome"><div class="welcome-orb">✳</div><div class="welcome-kicker" data-t="studio.welcomeKicker">FRKN AI STUDIO</div><h2 id="studioTitle">Bugün ne üzerine düşünelim?</h2><p id="studioDescription">Büyük fikirler, bazen tek bir soruyla başlar.</p><div class="suggestions" id="suggestions"></div></div>
+            <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
+          </div>
+          <div class="composer-area"><form id="promptForm" class="composer"><div class="composer-meta"><span id="composerToolName">✳ AI Sohbet</span><div class="select-wrap"><label for="toneSelect" data-t="studio.tone">Ton</label><select id="toneSelect"><option value="professional" data-t="tone.professional">Profesyonel</option><option value="friendly" data-t="tone.friendly">Samimi</option><option value="bold" data-t="tone.bold">İddialı</option><option value="minimal" data-t="tone.minimal">Sade</option><option value="creative" data-t="tone.creative">Yaratıcı</option></select></div></div><label class="sr-only" for="promptInput">Write a prompt</label><textarea id="promptInput" rows="3" maxlength="7000" placeholder="Neye ihtiyacın var?"></textarea><div class="composer-bottom"><div class="composer-hints"><span id="charCount">0 / 7000</span><span class="shortcut-hint" data-t="studio.shortcut">Ctrl + Enter ile gönder</span></div><button class="btn btn-primary send-btn" type="submit" id="sendBtn"><span data-t="studio.generate">Oluştur</span><span id="sendIcon">↗</span></button></div></form><div class="composer-footnote" data-t="studio.note">AI yanıtlarını kritik konularda mutlaka doğrulayın. Demo yalnızca metin üretir.</div></div>
+        </div>
+        <aside class="studio-right"><div class="right-header"><span data-t="studio.assistant">ASİSTANINIZ</span><span class="right-header-icon">✦</span></div><div class="right-avatar">✳</div><h3 data-t="studio.rightTitle">Daha iyi fikirler, birlikte.</h3><p data-t="studio.rightDesc">FRKN, her aracında ihtiyacına uygun bir yaklaşım benimser.</p><div class="right-divider"></div><div class="right-panel"><small data-t="studio.currentTool">AKTİF ARAÇ</small><strong id="rightToolTitle">AI Sohbet</strong><p id="rightToolDesc">Fikirlerini konuş, sorularına yanıt bul.</p></div><div class="right-panel"><small data-t="studio.privacy">GİZLİLİK</small><p data-t="studio.privacyDesc">Oturum geçmişi sadece bu tarayıcıda saklanır. Yanıt üretmek için mesajlar AI sağlayıcısına iletilir.</p></div><div class="right-bottom"><div class="right-spark">✦</div><span data-t="studio.disclaimer">FRKN — Demonstration build</span></div></aside>
+      </div>
+    </section>
+  </main>
+  <footer id="siteFooter" class="footer"><div class="container"><div class="footer-top"><div><a class="brand" href="#/" aria-label="FRKN home"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M23 9c-3-2-6-3-9-3-4 0-7 2-7 6s3 5 8 6l2 1c4 1 6 3 6 6s-4 5-9 5c-4 0-7-1-10-4" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round"/></svg></span><span>FRKN</span><span class="brand-ai">AI</span></a><p data-t="footer.desc">İyi fikirlerin, daha akıllı çalışma alanı.</p></div><div class="footer-links"><a href="#features" data-t="nav.features">Özellikler</a><a href="#how" data-t="nav.how">Nasıl çalışır?</a><a href="#/studio" data-t="nav.open">Stüdyoyu aç</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> FRKN AI Studio</span><span data-t="footer.note">Özgün demo proje · Gerçek API entegrasyonu · Satın alma altyapısı içermez</span></div></div></footer>
+</div>
+</body>
+</html>
